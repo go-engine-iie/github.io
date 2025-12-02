@@ -1,18 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>None</loc>
-         <lastmod>2025-11-19</lastmod>
+         <loc>https://go-engine-iie.github.io/</loc>
+         <lastmod>2025-12-02</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>None</loc>
-         <lastmod>2025-11-19</lastmod>
+         <loc>https://go-engine-iie.github.io/aboutme/</loc>
+         <lastmod>2025-12-02</lastmod>
          <changefreq>daily</changefreq>
     </url>
     <url>
-         <loc>None</loc>
-         <lastmod>2025-11-19</lastmod>
+         <loc>https://go-engine-iie.github.io/StudyNote/blog/</loc>
+         <lastmod>2025-12-02</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://go-engine-iie.github.io/StudyNote/git/commands/</loc>
+         <lastmod>2025-12-02</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://go-engine-iie.github.io/StudyNote/git/github/</loc>
+         <lastmod>2025-12-02</lastmod>
+         <changefreq>daily</changefreq>
+    </url>
+    <url>
+         <loc>https://go-engine-iie.github.io/StudyNote/project/lifeSharing/</loc>
+         <lastmod>2025-12-02</lastmod>
          <changefreq>daily</changefreq>
     </url>
 </urlset>
